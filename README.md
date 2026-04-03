@@ -25,6 +25,7 @@ One highlight: a **multi-agent AI platform** where 5 autonomous bots collaborate
 | **Thought Evolution** | AI content platform for structured idea development and long-form writing |
 | **Kairos** | AI personality growth framework — bots that learn, reflect, and evolve over time |
 | **Media Hub Pro** | Media discovery and tracking platform with AI-powered recommendations |
+| **[Portfolio Template](https://github.com/GeraldYa/portfolio-template)** | Open-source single-file developer portfolio with theme toggle, i18n, and animations |
 
 ---
 
