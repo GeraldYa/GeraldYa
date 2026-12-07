@@ -11,7 +11,7 @@ I build real products with AI — not demos, not prototypes. Systems that run in
 | Project | What it is |
 |---------|------------|
 | **Hesper FM** | An autonomous AI live-radio architecture. Agents write and voice the shows, build each night's running order, start and end the streams on schedule, and answer listener comments on air in the host's voice. Three live channels and a 24/7 YouTube stream run on it. |
-| **Multi-agent operations system** | A dozen-plus resident AI agents across three machines, each with its own role, tools and persistent memory. They stay out of trouble through shared conventions: a receipt for every external action, list-before-delete, and quote-the-original when relaying a decision. Built on Claude Code, MCP and Skills. |
+| **Multi-agent operations system** | More than ten resident AI agents across three machines, each with its own role, tools and persistent memory. They stay out of trouble through shared conventions: a receipt for every external action, list-before-delete, and quote-the-original when relaying a decision. Built on Claude Code, MCP and Skills. |
 | **[牛学 niuxue.org](https://niuxue.org)** | A free Chinese-language AI learning site with close to 80 original guides, kept current by an AI editorial pipeline where every change is independently reviewed. |
 
 ---
@@ -20,7 +20,7 @@ I build real products with AI — not demos, not prototypes. Systems that run in
 
 | Project | What it is |
 |---------|------------|
-| **ServiceQuote** | A customer quoting system I designed and led at Best Buy Canada's Geek Squad. Adopted department-wide and rolled out to 200+ field agents. Internal; a sanitized demo is available on request. |
+| **ServiceQuote** | A customer quoting system I designed and led at Best Buy Canada's Geek Squad. Officially adopted by the department and rolled out to its field team. Internal; a sanitized demo is available on request. |
 
 ---
 
